@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npx prisma:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(DATABASE_URL=\"postgresql://user:pass@localhost:5432/zorvyn\" npx prisma validate)",
+      "Bash(pg_isready)",
+      "Bash(psql -U postgres -c \"\\\\du\")",
+      "Bash(psql -c \"\\\\du\")",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(pg_isready:*)",
+      "Bash(psql:*)",
+      "Bash(sc query:*)",
+      "Bash(pg_ctl reload:*)",
+      "Bash(PGPASSWORD=postgres psql:*)",
+      "Bash(npm run:*)",
+      "Read(//tmp/**)",
+      "Bash(curl -s -X POST http://localhost:3000/api/v1/auth/login -H 'Content-Type: application/json' -d '{\"email\":\"admin@zorvyn.com\",\"password\":\"Admin1234\"}')",
+      "Bash(python -m json.tool)",
+      "Bash(curl -s http://localhost:3000/api/v1/transactions)",
+      "Bash(curl -s http://localhost:3000/api/v1/doesnotexist)"
+    ]
+  }
+}
