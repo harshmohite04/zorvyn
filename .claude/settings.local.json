@@ -20,7 +20,8 @@
       "Bash(curl -s -X POST http://localhost:3000/api/v1/auth/login -H 'Content-Type: application/json' -d '{\"email\":\"admin@zorvyn.com\",\"password\":\"Admin1234\"}')",
       "Bash(python -m json.tool)",
       "Bash(curl -s http://localhost:3000/api/v1/transactions)",
-      "Bash(curl -s http://localhost:3000/api/v1/doesnotexist)"
+      "Bash(curl -s http://localhost:3000/api/v1/doesnotexist)",
+      "Bash(python3:*)"
     ]
   }
 }

@@ -366,5 +366,3 @@ zorvyn/
     ├── globalSetup.ts    Migrate test DB before suite
     └── integration/      Auth, Users, Transactions, Dashboard, RBAC matrix
 ```
-#   z o r v y n  
- 
